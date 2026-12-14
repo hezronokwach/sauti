@@ -3,7 +3,7 @@
 # Credentials below are for local development only.
 services:
   postgres:
-    image: 'postgres:18.7'
+    image: 'postgres:19.0'
     environment:
       - 'POSTGRES_DB=sauti'
       - 'POSTGRES_USER=sauti'
